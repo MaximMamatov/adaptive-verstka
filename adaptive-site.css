@@ -113,7 +113,7 @@ body {
     font-weight: bold;
 }
 
-.categories {
+.tabs__categories {
     display: flex;
     flex-wrap: nowrap;
     margin-top: 24px;
@@ -126,12 +126,12 @@ body {
     scrollbar-width: none;
 }
 
-.categories-wrapper {
+.tabs__categories-wrapper {
     position: relative
 }
 
-.categories-wrapper::before,
-.categories-wrapper::after {
+.tabs__categories-wrapper::before,
+.tabs__categories-wrapper::after {
     content: "";
     position: absolute;
     top: 0;
@@ -141,22 +141,64 @@ body {
     z-index: 1;
 }
 
-.categories-wrapper::before {
+.tabs__categories-wrapper::before {
     left: 0;
     background: linear-gradient(to right, #F8F8F8, transparent);
 }
 
-.categories-wrapper::after {
+.tabs__categories-wrapper::after {
     right: 0;
     background: linear-gradient(to left, #F8F8F8, transparent);
 }
 
-.categories__repairable-devices,
-.categories__additional,
-.categories__prices,
-.categories__service-prices,
-.categories__addresses,
-.categories__special-prices {
+.categories-item {
+    flex-shrink: 0;
+    white-space: nowrap;
+
+    padding: 8px 12px;
+
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -0.2px;
+
+    border: 2px solid transparent;
+    border-radius: 8px;
+    color: #7E7E82;
+    height: 40px;
+}
+
+
+.tabs > input {
+    position: absolute;
+    opacity: 0;
+}
+
+.tabs__panel {
+    display: none;
+}
+
+#tab1:checked ~ .tabs__categories-wrapper label[for="tab1"],
+#tab2:checked ~ .tabs__categories-wrapper label[for="tab2"],
+#tab3:checked ~ .tabs__categories-wrapper label[for="tab3"],
+#tab4:checked ~ .tabs__categories-wrapper label[for="tab4"],
+#tab5:checked ~ .tabs__categories-wrapper label[for="tab5"],
+#tab6:checked ~ .tabs__categories-wrapper label[for="tab6"] {
+    border-color: #B8FFEC;
+    background-color: #FFFFFF;
+    color: #1B1C21;
+}
+
+#tab1:checked ~ .tabs__panels #content1,
+#tab2:checked ~ .tabs__panels #content2,
+#tab3:checked ~ .tabs__panels #content3,
+#tab4:checked ~ .tabs__panels #content4,
+#tab5:checked ~ .tabs__panels #content5,
+#tab6:checked ~ .tabs__panels #content6 {
+    display: block;
+}
+
+
+.tabs__category {
     flex-shrink: 0;
     white-space: nowrap;
     padding: 8px 12px;
@@ -171,17 +213,17 @@ body {
     height: 40px;
 }
 
-.categories__repairable-devices {
-    border-color: #B8FFEC;
-    background-color: #FFFFFF;
-}
-
-.description {
+#content1 {
     width: 320px;
     height: 322px;
 }
 
-.description__text {
+#content2 {
+    width: 320px;
+    height: 322px;
+}
+
+.description {
     margin: 24px 16px 0;
     font-weight: 400;
     size: 14px;
@@ -217,8 +259,6 @@ body {
     line-height: 24px;
     letter-spacing: -0.2px;
 }
-
-
 
 .description__image-wrapper {
     display: flex;

@@ -150,13 +150,6 @@
 </button>
 
     </header>
-
-
-
-
-
-
-
     <main class="main">
 
         
@@ -167,39 +160,36 @@
         <h1 class="main__title">Услуги и сервисы</h1>
     </div>
 
-<div class="categories-wrapper">
-<div class="categories">
 
-    <div class="categories__repairable-devices">
-        Ремонтируемые устройства
+<!-- Табы для горизонтального скроллера -->
+
+<div class="tabs">
+
+    <input type="radio" name="tab-group" id="tab1" checked>
+    <input type="radio" name="tab-group" id="tab2">
+    <input type="radio" name="tab-group" id="tab3">
+    <input type="radio" name="tab-group" id="tab4">
+    <input type="radio" name="tab-group" id="tab5">
+    <input type="radio" name="tab-group" id="tab6">
+
+
+    <div class="tabs__categories-wrapper">
+        <div class="tabs__categories">
+
+            <label for="tab1" class="tabs__category">Ремонтируемые устройства</label>
+            <label for="tab2" class="tabs__category">Дополнительно</label>
+            <label for="tab3" class="tabs__category">Цены</label>
+            <label for="tab4" class="tabs__category">Цены на услуги</label>
+            <label for="tab5" class="tabs__category">Адреса сервисных центров</label>
+            <label for="tab6" class="tabs__category">Специальные цены</label>
+
+        </div>
     </div>
-        
-    <div class="categories__additional">
-        Дополнительно
-    </div>
 
-    <div class="categories__prices">
-        Цены
-    </div>
+<div class="tabs__panels">
 
-    <div class="categories__service-prices">
-        Цены на услуги
-    </div>
-
-    <div class="categories__addresses">
-        Адреса сервисных центров
-    </div>
-
-    <div class="categories__special-prices">
-        Специальные цены
-    </div>
-
-</div>
-</div>
-
-
-<section class="description">
-    <p class="description__text">
+      <section class="tabs__panel" id="content1">
+    <p class="description">
     Мы являемся авторизованным сервисным центром по ремонту техники Dell.
     Только у нас вы можете отремонтировать свой ноутбук Dell с официальной
     гарантией производителя.
@@ -225,9 +215,49 @@
     <span class="description__read-more">
     Читать далее
     </span>
-    
-                
             </button>
+       </section>
+
+    
+
+<section class="tabs__panel" id="content2">
+    <p>
+    placeholder2
+    </p>
+</section>
+
+<section class="tabs__panel" id="content3">
+    <p>
+    placeholder3
+    </p>
+</section>
+
+<section class="tabs__panel" id="content4">
+    <p>
+    placeholder4
+    </p>
+</section>
+
+<section class="tabs__panel" id="content5">
+    <p>
+    placeholder5
+    </p>
+</section>
+
+<section class="tabs__panel" id="content6">
+    <p>
+    placeholder6
+    </p>
+</section>
+
+
+
+</div>
+
+</div>
+
+
+
 
 
 
