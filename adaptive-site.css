@@ -215,12 +215,30 @@ body {
 
 #content1 {
     width: 320px;
-    height: 322px;
+    min-height: 322px;
 }
 
 #content2 {
     width: 320px;
-    height: 322px;
+    min-height: 322px;
+}
+
+#read-more {
+    display: none;
+}
+
+.description__read-more-content {
+    display: none;
+
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+    margin-left: 20px;
+}
+
+#read-more:checked ~ .description__read-more-content {
+    display: block;
 }
 
 .description {
@@ -231,6 +249,12 @@ body {
     letter-spacing: 0.2px;
     line-height: 18px;
     font-size: 14px;
+}
+
+.description__read-more-icon {
+    width: 7.41px;
+    height: 10.29px;
+
 }
 
 .description__read-more-button {
@@ -245,19 +269,6 @@ body {
 
     margin-top: 16px;
     margin-left: 24.29px;
-}
-
-.description__read-more-icon {
-    width: 7.41px;
-    height: 10.29px;
-
-}
-
-.description__read-more {
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
-    letter-spacing: -0.2px;
 }
 
 .description__image-wrapper {
