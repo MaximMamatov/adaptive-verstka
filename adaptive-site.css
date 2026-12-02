@@ -63,18 +63,6 @@ body {
   flex-shrink: 0;
 }
 
-.repair__button {
-  width: 100%;
-  max-width: 100%;
-  margin-left: auto;
-}
-
-.status__button {
-  width: 100%;
-  max-width: 100%;
-  margin-left: auto;
-}
-
 .header__logo {
   display: block;
   flex-shrink: 0;
@@ -289,6 +277,7 @@ body {
 
 .description__image-wrapper {
   display: flex;
+  margin-top: 22.41px;
 }
 
 .description__image {
