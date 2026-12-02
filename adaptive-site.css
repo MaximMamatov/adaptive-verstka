@@ -28,8 +28,6 @@ body {
 
 
 
-
-
 .header {
     display: flex;
     align-items: center;
@@ -127,7 +125,8 @@ body {
 }
 
 .tabs__categories-wrapper {
-    position: relative
+    position: relative;
+    width: 320px;
 }
 
 .tabs__categories-wrapper::before,
@@ -241,6 +240,10 @@ body {
     display: block;
 }
 
+#read-more:checked ~ .description__read-more-button {
+    display: none;
+}
+
 .description {
     margin: 24px 16px 0;
     font-weight: 400;
@@ -297,7 +300,51 @@ body {
 /* Планшет и компьютер */
 @media (min-width: 768px) {
     .header {
-        min-height: 100px;
+        min-height: 88px;
     }
+
+
+.header__logo {
+    display: flex;
+    width: 96.55px;
+    height: 50.81px;
+}
+
+
+
+
+
+
+
+    .main__title-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.tabs__categories {
+    display: flex;
+    flex-wrap: nowrap;
+    margin-top: 32px;
+    padding-left: 16px;
+    
+    gap: 19.56px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+
+.description {
+    margin: 32px 16px 0;
+    font-weight: 400;
+    size: 14px;
+
+    letter-spacing: 0.2px;
+    line-height: 18px;
+    font-size: 14px;
+}
+
 }
 
