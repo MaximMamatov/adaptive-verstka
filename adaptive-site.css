@@ -227,22 +227,23 @@ body {
 }
 
 .description__read-more-content {
-    display: none;
+    margin: 0px 16px 0;
+    font-weight: 400;
+    size: 14px;
 
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
-    letter-spacing: -0.2px;
-    margin-left: 20px;
+    letter-spacing: 0.2px;
+    line-height: 18px;
+    font-size: 14px;
+    display: none;
 }
 
 #read-more:checked ~ .description__read-more-content {
     display: block;
 }
 
-#read-more:checked ~ .description__read-more-button {
-    display: none;
-}
+/* #read-more:checked ~ .description__read-more-button {
+    
+} */
 
 .description {
     margin: 24px 16px 0;
