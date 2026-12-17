@@ -71,14 +71,14 @@ body {
 }
 
 .header__divider {
-  display: block;
   flex-shrink: 0;
   width: 2px;
   height: 32px;
+  display: none;
 }
 
 .header__second-divider {
-  display: none;
+  display: block;
   flex-shrink: 0;
   width: 2px;
   height: 32px;
@@ -303,6 +303,13 @@ body {
   }
 
   .header__second-divider {
+    display: flex;
+    flex-shrink: 0;
+    width: 2px;
+    height: 32px;
+  }
+
+  .header__divider {
     display: flex;
   }
 
