@@ -262,9 +262,9 @@ body {
   display: block;
 }
 
-#read-more:checked ~ .description__read-more-button {
+/* #read-more:checked ~ .description__read-more-button {
   display: none;
-}
+} */
 
 .description {
   font-weight: 400;
@@ -435,6 +435,11 @@ body {
   .tabs__categories-wrapper::before,
   .tabs__categories-wrapper::after {
     display: none;
+  }
+
+  .tabs__categories {
+    flex-wrap: wrap;
+    margin-top: 8px;
   }
 }
 
