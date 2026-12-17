@@ -192,7 +192,8 @@ body {
 #tab3:checked ~ .tabs__categories-wrapper label[for="tab3"],
 #tab4:checked ~ .tabs__categories-wrapper label[for="tab4"],
 #tab5:checked ~ .tabs__categories-wrapper label[for="tab5"],
-#tab6:checked ~ .tabs__categories-wrapper label[for="tab6"] {
+#tab6:checked ~ .tabs__categories-wrapper label[for="tab6"],
+#tab7:checked ~ .tabs__categories-wrapper label[for="tab7"] {
   border-color: #b8ffec;
   background-color: #ffffff;
   color: #1b1c21;
@@ -203,7 +204,8 @@ body {
 #tab3:checked ~ .tabs__panels #content3,
 #tab4:checked ~ .tabs__panels #content4,
 #tab5:checked ~ .tabs__panels #content5,
-#tab6:checked ~ .tabs__panels #content6 {
+#tab6:checked ~ .tabs__panels #content6,
+#tab7:checked ~ .tabs__panels #content7 {
   display: block;
 }
 
@@ -364,7 +366,8 @@ body {
   #tab3:checked ~ .tabs__panels #content3,
   #tab4:checked ~ .tabs__panels #content4,
   #tab5:checked ~ .tabs__panels #content5,
-  #tab6:checked ~ .tabs__panels #content6 {
+  #tab6:checked ~ .tabs__panels #content6,
+  #tab7:checked ~ .tabs__panels #content7 {
     display: flex;
     gap: 48px;
   }
